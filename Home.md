@@ -1,5 +1,3 @@
-Welcome to the abmoll.github.io wiki!
-
 **Full Stack Software**
 **Engineer**
 **Denovo Ventures, LLC**
